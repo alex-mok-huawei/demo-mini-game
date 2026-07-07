@@ -1,0 +1,4 @@
+# No external dependencies required!
+# Tkinter is included with Python's standard library.
+#
+# Just run: python game.py
